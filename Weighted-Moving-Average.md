@@ -4,7 +4,7 @@ Weighted Moving Averages (WMAs) were developed to expand upon traditional Moving
 
 **Calculations**
 
-![]()
+![](https://github.com/geopayme/CryptoPulseAnalyzer/blob/main/images/WMA.png)
 
 **Takeaways**
 
