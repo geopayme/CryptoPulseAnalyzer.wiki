@@ -3,7 +3,7 @@
 
 Who Should Read "BITCOIN: BUY - SELL - HODL"?
 
-![alt text](<img src="/img/contact.png" alt="image" width="50%" height="auto">)
+![alt text](<img src="https://github.com/geopayme/CryptoPulseAnalyzer/blob/main/images/Amazon-Book.jpg" alt="image" width="50%" height="auto">)
 
 Institutional Investors: Understanding the impact of digital assets on traditional investment strategies is crucial for those managing large portfolios. This book offers the depth and breadth of knowledge needed to make informed decisions in this new landscape.
 
