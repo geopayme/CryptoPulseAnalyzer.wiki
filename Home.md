@@ -3,7 +3,7 @@
 
 Who Should Read "BITCOIN: BUY - SELL - HODL"? - The Best Companion Book for the TradingView Indicator.
 
-<img src="https://raw.githubusercontent.com/geopayme/CryptoPulseAnalyzer/main/images/Amazon-Book.jpg" alt="image" width="30%" height="auto">
+<img align="center" src="https://raw.githubusercontent.com/geopayme/CryptoPulseAnalyzer/main/images/Amazon-Book.jpg" alt="image" width="30%" height="auto">
 
 [Buy On Amazon](https://www.amazon.com/dp/B0CT89X2Z2)
 
