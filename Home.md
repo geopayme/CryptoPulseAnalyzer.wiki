@@ -1,7 +1,7 @@
 # Welcome to the Crypto Pulse Analyzer Wiki!
 
 
-Who Should Read "BITCOIN: BUY - SELL - HODL"?
+Who Should Read "BITCOIN: BUY - SELL - HODL"? - The Best Companion Book for the TradingView Indicator.
 
 <img src="https://raw.githubusercontent.com/geopayme/CryptoPulseAnalyzer/main/images/Amazon-Book.jpg" alt="image" width="30%" height="auto">
 
