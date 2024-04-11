@@ -4,7 +4,7 @@ Weighted Moving Averages (WMAs) were developed to expand upon traditional Moving
 
 **Calculations**
 
-
+![]()
 
 **Takeaways**
 
